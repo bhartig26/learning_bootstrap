@@ -1,0 +1,19 @@
+.card:hover{
+    box-shadow: 4px 4px 4px lightsalmon;
+
+}
+
+.carousel-inner{
+height: 405px;
+
+}
+.carousel-inner h5{
+    color:yellow;
+
+}
+.navbar{
+    background-color: lightsalmon;
+}
+.card image{
+    height:180px
+}
